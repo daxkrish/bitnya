@@ -8,3 +8,17 @@ body{
 button{
     cursor: pointer;
 }
+
+input,
+button{
+    padding: 6px 10px;
+    margin: 4px 6px 8px 0;
+}
+
+table{
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+th, td{
+    padding: 8px 12px;
+}
