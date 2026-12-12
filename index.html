@@ -8,7 +8,10 @@
 </head>
 <body>
     <h2>BITNYA</h2>
-    <p>Nearby Meetup: </p>
+    <div class="card">
+        <p>Server Status: Online</p>
+        <p>Nearby Meetups: 5</p>
+    </div>
     <h3>Host a Meetup</h3>
     <form>
         <label for="meetup-title">Meetup Title</label>
@@ -49,7 +52,7 @@
     <form>
         <label for="power-watts">Power (W)</label>
         <input id="power-watts" type="number" placeholder="3200"/>
-        <label for="elec-rate">Electricity Cost ($/kWh)</label>
+        <label for="elec-rate">Electricity Cost($/kWh)</label>
         <input id="elec-rate" type="number" step="0.1" placeholder="0"/>
         <button type="submit">Calculate</button>
     </form>

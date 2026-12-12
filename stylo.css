@@ -29,3 +29,10 @@ button:hover{
     background-color:   #2563eb;
     color: #ffffff;
 }
+
+.card{
+    border: 1px solid #0d203c;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
