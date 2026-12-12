@@ -1,23 +1,25 @@
 body{
     font-family:    Arial, Helvetica, sans-serif;
-    max-width: 800px;
-    margin: 24px auto;
-    padding: 0 16px;
+    max-width: 900px;
+    margin:0px auto;
+    padding: 20px;
 }
-
+input{
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+}
 button{
     cursor: pointer;
 }
-
 input,
 button{
     padding: 6px 10px;
     margin: 4px 6px 8px 0;
 }
-
 table{
     border-collapse: collapse;
     margin-top: 8px;
+    width: 100%;
 }
 th, td{
     border: 1px solid #7aa6e7;
@@ -34,10 +36,9 @@ input:focus{
     outline: 2px solid #2563eb;
 }
 button:hover{
-    background-color:   #2563eb;
+    background-color:   #c07ae6;
     color: #ffffff;
 }
-
 .card{
     border: 1px solid #0d203c;
     border-radius: 8px;
@@ -45,7 +46,6 @@ button:hover{
     margin-bottom: 16px;
     background-color: #9971e9;
 }
-
 .top-bar{
     display: flex;
     justify-content: space-between;
@@ -70,3 +70,26 @@ label{
 .card p{
     margin: 6px 0;
 }
+button{
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    background-color: #af28e9;
+}
+.top-bar{
+    padding-bottom: 12px;
+    border-bottom: 1px solid #cbd5e1;
+}
+.top-bar h2{
+    margin: 0;
+}
+
+th{
+    background-color: #3c6c9c;
+    font-weight: 600;
+}
+.dashboard-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
