@@ -58,3 +58,7 @@ button:hover{
     border-radius: 999px;
     font-size: 14px;
 }
+label{
+    font-weight: bold;
+    margin-right: 8px;
+}
