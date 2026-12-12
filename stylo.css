@@ -36,3 +36,17 @@ button:hover{
     padding: 16px;
     margin-bottom: 16px;
 }
+
+.top-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+.status-bridge{
+    background-color: #ee21d6;
+    color: #ba2ee1;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 14px;
+}
