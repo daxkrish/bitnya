@@ -23,7 +23,7 @@
         <p>Safety Check: Verify address and network before signing</p>
     </div>
     <h3>Authorised Miners</h3>
-    <table border="1">
+    <table border="1 ">
         <thead>
             <tr>
                 <th>Model</th>
@@ -44,5 +44,13 @@
             </tr>
         </tbody>
     </table>
+    <h3>Mining Benifit Calculator</h3>
+    <form>
+        <label for="power-watts">Power (W)</label>
+        <input id="power-watts" type="number" placeholder="3200"/>
+        <label for="elec-rate">Electricity Cost ($/kWh)</label>
+        <input id="elec-rate" type="number"  placeholder="0"/>
+        <button type="submit">Calculate</button>
+    </form>
 </body>
 </html>
