@@ -62,3 +62,10 @@ label{
     font-weight: bold;
     margin-right: 8px;
 }
+.card h3{
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.card p{
+    margin: 6px 0;
+}
