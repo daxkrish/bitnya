@@ -92,4 +92,13 @@ th{
     grid-template-columns: 1fr 1fr;
     gap: 16px;
 }
+.dashboard-grid .card{
+    margin bottom: 0;
+}
+
+@media (max-widht: 700px){
+    .dashboard-grid{
+        grid-template-columns: 1fr;
+    }
+}
 
