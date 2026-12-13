@@ -52,6 +52,10 @@ button:hover{
     background-color: #9971e9;
     box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
 }
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
 .card:hover{
     box-shadow: 0 8px 20px rgba(233, 253, 52, 0.25);
 }
@@ -77,10 +81,7 @@ label{
     display: inline-block;
     min-width: 120px;
 }
-.card h3{
-    margin-top: 0;
-    margin-bottom: 10px;
-}
+
 .card p{
     margin: 6px 0;
 }
