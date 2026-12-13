@@ -8,6 +8,11 @@ input{
     border: 1px solid #94a3b8;
     border-radius: 6px;
 }
+input:focus{
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
 button{
     cursor: pointer;
 }
