@@ -62,10 +62,15 @@ button:hover{
     padding: 4px 10px;
     border-radius: 999px;
     font-size: 14px;
+    border: 1px solid #db84fe;
+    letter-spacing: 0.5px;
+    font-weight: 600;
 }
 label{
     font-weight: bold;
     margin-right: 8px;
+    display: inline-block;
+    min-width: 120px;
 }
 .card h3{
     margin-top: 0;
